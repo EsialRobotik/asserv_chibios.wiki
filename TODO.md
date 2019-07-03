@@ -1,3 +1,4 @@
+* Ajouter le fichier geogebra dans la vue !!!!!!
 * Faire en sorte que la configuration soit clair ! Un fichier config.h ça serait pas du luxe !
 * Les courbes d'accélérations sont à appliquer sur les sorties des régulateur de vitesse et angle individuellement et avant mixage vers les contrôleurs en vitesse en dessous.
 * Ajouter une target dans le makefile pour flasher la code via openocd 
