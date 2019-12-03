@@ -1,1 +1,1 @@
-![uml](![uncached image](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://github.com/EsialRobotik/asserv_nucleo/blob/master/misc/arch.plantuml))
+![](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/EsialRobotik/asserv_nucleo/master/misc/arch.plantuml)
