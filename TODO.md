@@ -11,6 +11,6 @@
 * Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'
 * Intégrer le même protocole de communication utilisé précédemment entre la carte et la raspberry.
 * Commenter .... 
-* ~~Faire des pages wiki pour expliquer la gestion de la consigne enchaîné, l'archi du contrôleur ~~
+* ~~Faire des pages wiki pour expliquer la gestion de la consigne enchaîné, l'archi du contrôleur~~
   * Peut être faire des laïus sur les différentes configurations
 * Voir si plusieurs set de coefficients seraient utiles en fonction de la vitesse demandé (ou actuelle?)
