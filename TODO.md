@@ -4,7 +4,7 @@
   * Y'a du mieux, chaque instance son main, y'a qu'a recopier l'existant...
 * ~~Les courbes d'accélérations sont à appliquer sur les sorties des régulateur de vitesse et angle individuellement et avant mixage vers les contrôleurs en vitesse en dessous.~~
   * a tester néanmoins
-* ~~Ajouter une target dans le makefile pour flasher la code via openocd ~~
+* ~~Ajouter une target dans le makefile pour flasher la code via openocd~~
 * Le buffer circulaire de commande ne semble pas threadsafe, utiliser un service de chibiOS semble une bonne idée...
 * Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
