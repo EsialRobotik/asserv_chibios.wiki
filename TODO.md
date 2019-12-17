@@ -13,4 +13,5 @@
 * Commenter .... 
 * ~~Faire des pages wiki pour expliquer la gestion de la consigne enchaîné, l'archi du contrôleur~~
   * Peut être faire des laïus sur les différentes configurations
-* Voir si plusieurs set de coefficients seraient utiles en fonction de la vitesse demandé (ou actuelle?)
+* ~~Voir si plusieurs set de coefficients seraient utiles en fonction de la vitesse demandé (ou actuelle?)~~
+  * Done, mais il faudrait tester ...
