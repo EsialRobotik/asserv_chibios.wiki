@@ -1,3 +1,4 @@
+* Avoir un comptage en différentiel des ticks codeurs ( pour pouvoir avoir le compte total dans le shell )
 * ~~Ajouter le fichier geogebra dans la vue !!!!!!~~ 
   * un peu plus de précisions dans le fichier ça serait bien :)
 * ~~Faire en sorte que la configuration soit clair ! Un fichier config.h ça serait pas du luxe !~~ 
