@@ -12,7 +12,8 @@
    * En fait, il n'y a pas vraiment de service chibios qui semble convenir. Il faudrait trouver un ring buffer lock free...
 * Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
-* Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'
+* ~~Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'~~
+  * Fait, mais à tester !
 * Intégrer le même protocole de communication utilisé précédemment entre la carte et la raspberry.
 * Commenter .... 
 * ~~Faire des pages wiki pour expliquer la gestion de la consigne enchaîné, l'archi du contrôleur~~
