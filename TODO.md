@@ -8,8 +8,9 @@
   * ~~a tester néanmoins~~
   * OK! Reste à determiner s'il ne faudrait pas que cela s'applique uniquement à l'accélération ( et laisser le régu proportionnel se débrouiller pour la décélération )
 * ~~Ajouter une target dans le makefile pour flasher la code via openocd~~
-* Le buffer circulaire de commande ne semble pas threadsafe, utiliser un service de chibiOS semble une bonne idée...
-   * En fait, il n'y a pas vraiment de service chibios qui semble convenir. Il faudrait trouver un ring buffer lock free...
+* ~~Le buffer circulaire de commande ne semble pas threadsafe, utiliser un service de chibiOS semble une bonne idée...~~
+   * ~~En fait, il n'y a pas vraiment de service chibios qui semble convenir. Il faudrait trouver un ring buffer lock free...~~
+   * En fait, il est thread safe si y'a 1 producteur et 1 consommateur ( ce qui est le cas )
 * Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'~~
