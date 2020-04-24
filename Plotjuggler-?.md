@@ -19,25 +19,24 @@ La fenêtre classique de PlotJuggler reste ouverte, vous permettant de visualise
 
 Toutes ces données sont disponibles par itération de la boucle d'asservissement. 
 
-* raw_encoder/right              : Nombre de tick de l'encodeur droit
-* raw_encoder/left               : Nombre de tick de l'encodeur gauche
-* angle_regulator/goal           : Consigne d'entrée du régulateur d'angle en rad 
-* angle_regulator/accumulator    : Angle actuel en rad stocké par le régulateur
-* angle_regulator/output         : Consigne de sortie du régulateur d'angle en rad/sec 
-* angle_regulator/limited_output : Consigne de sortie du régulateur d'angle en rad/sec après limitation de l’accélération
-* distance_regulator/goal           : Consigne d'entrée du régulateur de distance en mm 
-* distance_regulator/accumulator    : Distance actuel en mm stocké par le régulateur
-* distance_regulator/output         : Consigne de sortie du régulateur de distance en mm/sec 
-* distance_regulator/limited_output : Consigne de sortie du régulateur de vitesse en mm/sec après limitation de l’accélération
-* speed/right/goal                      : Consigne d'entrée du régulateur en vitesse droit en mm/sec
-* speed/left/goal                       : Consigne d'entrée du régulateur en vitesse gauche en mm/sec
-* speed/right/current                   : Vitesse droite estimé d'après les ticks du codeurs droit.
-* speed/left/current                    : Vitesse gauche estimé d'après les ticks du codeurs gauche.
-* speed/right/outputConsign             : Consigne de sortie du régulateur de vitesse droit en pourcentage de puissance [-100%;100%]
-* speed/left/outputConsign              : Consigne de sortie du régulateur de vitesse gauche en pourcentage de puissance [-100%;100%
-* speed/right/output_consign_integrated : Part de l'intégrale dans la valeur de speed/right/outputConsign
-* speed/left/output_consign_integrated  : Part de l'intégrale dans la valeur de speed/left/outputConsign
-
+* __raw_encoder/right__              : Nombre de tick de l'encodeur droit
+* __raw_encoder/left__              : Nombre de tick de l'encodeur gauche
+* __angle_regulator/goal__           : Consigne d'entrée du régulateur d'angle en rad 
+* __angle_regulator/accumulator__    : Angle actuel en rad stocké par le régulateur
+* __angle_regulator/output__         : Consigne de sortie du régulateur d'angle en rad/sec 
+* __angle_regulator/limited_output__ : Consigne de sortie du régulateur d'angle en rad/sec après limitation de l’accélération
+* __distance_regulator/goal__           : Consigne d'entrée du régulateur de distance en mm 
+* __distance_regulator/accumulator__    : Distance actuel en mm stocké par le régulateur
+* __distance_regulator/output__         : Consigne de sortie du régulateur de distance en mm/sec 
+* __distance_regulator/limited_output__ : Consigne de sortie du régulateur de vitesse en mm/sec après limitation de l’accélération
+* __speed/right/goal__                      : Consigne d'entrée du régulateur en vitesse droit en mm/sec
+* __speed/left/goal__                       : Consigne d'entrée du régulateur en vitesse gauche en mm/sec
+* __speed/right/current__                   : Vitesse droite estimé d'après les ticks du codeurs droit.
+* __speed/left/current__                    : Vitesse gauche estimé d'après les ticks du codeurs gauche.
+* __speed/right/outputConsign__             : Consigne de sortie du régulateur de vitesse droit en pourcentage de puissance [-100%;100%]
+* __speed/left/outputConsign__              : Consigne de sortie du régulateur de vitesse gauche en pourcentage de puissance [-100%;100%
+* __speed/right/output_consign_integrated__ : Part de l'intégrale dans la valeur de speed/right/outputConsign
+* __speed/left/output_consign_integrated__  : Part de l'intégrale dans la valeur de speed/left/outputConsign
 
 
 NB: Les données peuvent être affichés groupés ou à plat, en utilisant ce bouton : 
