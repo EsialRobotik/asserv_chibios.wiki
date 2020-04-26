@@ -38,3 +38,15 @@ asserv motorspeed r 10
 ```
 
 Si c'est le mauvais moteur qui tourne, on si le sens est mauvais, on fait les modifications nécessaires. 
+
+
+# Réglage des constances physiques
+
+Il vous faut simplement spécifier : 
+ * ENCODERS_WHEELS_RADIUS_MM : le rayon de vos roues codeuses
+ * ENCODERS_WHEELS_DISTANCE_MM : distance entre les 2 roues codeuses
+ * ENCODERS_TICKS_BY_TURN : nombre de ticks par tour de vos encodeurs.
+
+Par ailleurs, la valeur MAX_SPEED_MM_PER_SEC permet de donner la vitesse maximale atteignable pour votre robot. Cette vitesse s'applique pour les 2 régulateurs de vitesses, vous pouvez donc donner la vitesse max réelle de votre robot ( vous pouvez le déterminer en envoyant la commande de vitesse max aux 2 moteurs et regarder le résultat dans plotjuggler. Mais faites gaffes :) ).
+Surtout, la valeur de  MAX_SPEED_MM_PER_SEC doit être une vitesse **atteignable** ! 
+
