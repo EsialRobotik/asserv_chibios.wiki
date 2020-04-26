@@ -11,8 +11,6 @@ Pour récupérer les données de la carte d'asservissement, j'ai développé un 
 
 Ouvrez simplement le plugin asserv_stream, et ouvrez le bon device. De manière générale, soit /dev/ttyACM0 ou /dev/ttyACM1.
 
-TODO: screenshot
-
 La fenêtre classique de PlotJuggler reste ouverte, vous permettant de visualiser les données, et une autre fenêtre s'ouvre, vous permettant d'envoyer des commandes prédéfinies pour vous aider dans votre réglage.
 
 ### Les données disponibles
@@ -40,4 +38,12 @@ Toutes ces données sont disponibles par itération de la boucle d'asservissemen
 
 
 NB: Les données peuvent être affichés groupés ou à plat, en utilisant ce bouton : 
-TODO: screenshot  
+![](https://raw.githubusercontent.com/EsialRobotik/asserv_nucleo/master/misc/images_wiki/group.png)
+
+### Bizarreries
+
+Il y a 2 comportements gênants dans le plugin plotjuggler, que je n'arrive pas à régler, mais qui ne gênent en rien son utilisation. 
+
+A l'ouverture du port /dev/ttyACMxx, le drivers met du temps à tomber en marche, et l'ouverture du device peut être refusé pendant quelques secondes. Insistez, ça va finir par marcher. 
+
+Lorsque vous vous déconnectez/reconnectez du stream après avoir reseter la carte, les données sont souvent incohérentes pour plotjuggler. Il faut vider le buffer de données de plotjuggler pour que cela retombe en marche, dans Data -> "Clear data points", ou plus rapidement avec le raccourci Ctrl+Shift+c
