@@ -11,8 +11,19 @@ Ensuite, on commence par définir un sens pour le robot. Simplement, définir o�
 # Réglage du sens des encodeurs 
 
 __Information dans plotjuggler__ : raw_encoder/left & raw_encodeur_right
-Tout d'abord, régler les inversions dans votre classe encodeur pour que le codeur droit bouge dans plotjuggler lorsque vous faites tourner le codeur droit. Une fois fait, vérifiez que lorsque vous faites avancer le robot vers l'avant, les ticks des codeurs sont positifs. Exemple:
-INSERT IMG !
+
+Tout d'abord, régler les inversions dans votre classe encodeur pour que le codeur **droit** bouge dans plotjuggler lorsque vous faites tourner le codeur **droit** (respectivement pour le gauche).
+Ensuite, vérifiez que lorsque vous faites avancer le robot vers l'avant, les ticks des codeurs sont positifs. 
+
+Exemple:
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/encodeur_ko.png)
+Ici, les 2 codeurs sont dans le mauvais sens.
+
+![](https://raw.githubusercontent.com/EsialRobotik/asserv_nucleo/master/misc/images_wiki/encodeur_ko2.png)
+Ici le codeur gauche est dans le mauvais sens.
+
+![](https://raw.githubusercontent.com/EsialRobotik/asserv_nucleo/master/misc/images_wiki/encodeur_ok.png)
+Ici c'est ok !
 
 # Réglage du sens des moteurs
 
