@@ -27,6 +27,14 @@ Ici c'est ok !
 
 # Réglage du sens des moteurs
 
+Tout d'abord, surélevez votre robot pour qu'il ne s'enfuie pas :)
+Ensuite, on va désactiver la sortie de la boucle d'asservissement aux moteurs avec la commande:
+``` bash
+asserv enablemotor 0
+```
+Puis, on demande au moteur droit d'avancer avec la commande:
+``` bash
+asserv motorspeed r 10
+```
 
-
-
+Si c'est le mauvais moteur qui tourne, on si le sens est mauvais, on fait les modifications nécessaires. 
