@@ -6,7 +6,7 @@
   * Y'a du mieux, chaque instance son main, y'a qu'a recopier l'existant...
 * ~~Les courbes d'accélérations sont à appliquer sur les sorties des régulateur de vitesse et angle individuellement et avant mixage vers les contrôleurs en vitesse en dessous.~~
   * ~~a tester néanmoins~~
-  * OK! Reste à determiner s'il ne faudrait pas que cela s'applique uniquement à l'accélération ( et laisser le régu proportionnel se débrouiller pour la décélération )
+  * ~~OK! Reste à determiner s'il ne faudrait pas que cela s'applique uniquement à l'accélération ( et laisser le régu proportionnel se débrouiller pour la décélération )~~  => Ca semble satisfaisant 
 * ~~Ajouter une target dans le makefile pour flasher la code via openocd~~
 * ~~Le buffer circulaire de commande ne semble pas threadsafe, utiliser un service de chibiOS semble une bonne idée...~~
    * ~~En fait, il n'y a pas vraiment de service chibios qui semble convenir. Il faudrait trouver un ring buffer lock free...~~
