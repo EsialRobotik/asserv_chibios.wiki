@@ -11,7 +11,8 @@
 * ~~Le buffer circulaire de commande ne semble pas threadsafe, utiliser un service de chibiOS semble une bonne idée...~~
    * ~~En fait, il n'y a pas vraiment de service chibios qui semble convenir. Il faudrait trouver un ring buffer lock free...~~
    * En fait, il est thread safe si y'a 1 producteur et 1 consommateur ( ce qui est le cas )
-* Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )
+* ~~Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )~~
+  * Ce n'est pas possible de la même manière, voir réponse ici : https://os.mbed.com/questions/81309/How-to-use-file-systems-to-create-LocalF/
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'~~
   * Fait, mais à tester !
