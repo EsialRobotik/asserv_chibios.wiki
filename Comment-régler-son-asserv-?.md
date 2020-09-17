@@ -83,5 +83,13 @@ Il est important que les consignes de vitesses limités en accélération soient
 La limite d'accélération en sortie du régulateur de cap est simple et est exprimé directement en mm/s^2 ( ou delta_max_par_tour_de_boucle/frequence_asserv ).
 >> screenshot avec limitation en pente <<
 
-La limite d'accélération en sortie du régulateur de distance est un poil plus 
+La limite d'accélération en sortie du régulateur de distance est un poil plus complexe. On peut accélérer assez fort une fois le robot en mouvement, mais beaucoup moins quand il est à l'arrêt ou presque! Donc on va régler 3 valeurs : 
+ * l'accélération minimale (acc_max) qui va être appliqué quand le robot est à l'arret
+ * l'accélération maximale (acc_min) qui va être appliqué quand le robot avancera assez vite
+ * la vitesse (V_seuil) à partir de laquelle on considèrera que le robot avance assez vite pour appliquer l'accélération maximale.
 
+Si la vitesse courante est supérieure à V_seuil, alors l'accélération sera limité à acc_max
+Sinon, l'accélération sera limité à  acc_min + |V_courante| / V_seuil * (acc_max-acc_min)
+
+
+>> screenshot avec limitation pente << 
