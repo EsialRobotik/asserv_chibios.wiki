@@ -1,3 +1,9 @@
+# Prio
+* Faire une passage sur le nommage des variable ( avec les unités précisés)
+* Mettre en conf la V2 des goto enchainé
+* Mettre les PI adaptatif dans une branche feature ( ou interface avec plusieurs classes possible plutôt...)
+
+# Non prio
 * Inclure drivers slave I2C dans chibiOS : http://www.chibios.com/forum/viewtopic.php?t=3544
 * ~~Avoir un comptage en différentiel des ticks codeurs ( pour pouvoir avoir le compte total dans le shell )~~
 * ~~Ajouter le fichier geogebra dans la vue !!!!!!~~ 
@@ -13,7 +19,6 @@
    * En fait, il est thread safe si y'a 1 producteur et 1 consommateur ( ce qui est le cas )
 * ~~Voir si une configuration dans un fichier texte sauvegardé sur la mémoire interne de la carte est possible (de la même manière qu'on le faisait sur l'ancienne asserv sur la mbed )~~
   * Ce n'est pas possible de la même manière, voir réponse ici : https://os.mbed.com/questions/81309/How-to-use-file-systems-to-create-LocalF/
-* Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'~~
   * Fait, mais à tester !
 * Intégrer le même protocole de communication utilisé précédemment entre la carte et la raspberry.
