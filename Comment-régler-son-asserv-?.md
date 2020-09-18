@@ -93,3 +93,41 @@ Sinon, l'accélération sera limité à  acc_min + |V_courante| / V_seuil * (acc
 
 
 >> screenshot avec limitation pente << 
+
+# Réglage du CommandManager
+
+Le commandManager est la classe qui prend en entrée les commandes externes de haut niveau reçu ( va à tel point sur la table, avance de x mm, tourne de y radian, .... ) et les transforme en consignes pour les régulateurs de cap et de distance. Voir la page de présentation de l'archi : https://github.com/EsialRobotik/asserv_nucleo/wiki/Architecture
+
+## Réglage liée aux commandes basiques
+
+Pour les commandes basiques ( avance, tourne, fait face à un point), il n'y a que 2 paramètres à régler qui servent à décider si la consigne a été atteinte ou non : 
+  * m_arrivalAngleThreshold_rad l'erreur sur le régulateur d'angle en dessous du quel on considère être arrivé 
+  * arrivalDistanceThreshold_mm l'erreur sur le régulateur de distance en dessous du quel on considère être arrivé
+
+## Réglage liée au goto non enchainé
+
+Pour les commandes de types goto non enchainé, on utilise les paramètres précédents pour savoir si on est arrivé sur la cible. En plus, on défini un angle minimale gotoAngleThreshold_rad en dessous du quel, on se contente de tourner sans avancer. Par exemple, si une commande goto demande d'aller derrière la position actuelle du robot, on se tourne d'abord pour y faire face, puis on avance. 
+
+## Réglage liée au goto enchainé
+
+Le goto enchainé se base sur les réglages précédents. La 1ière version naïve de cet algorithme était de définir un cercle de rayon r_enchaine autour du robot.
+Si la cible n'est pas dans le cercle, on génère une consigne vers l'intersection de la ligne du centre du robot vers la cible et le cercle de rayon r_enchaine. 
+Si la cible est dans le cercle, on génère une consigne vers la cible, ou on change de cible si la prochaine commande est enchainable.
+
+>>> screenshot avec géogebra ou version simplifié <<<
+
+
+Le soucis étant que le rayon r_enchaine donne une vitesse constante au robot ( cela génère une erreur de distance constante et le régulateur de distance est un simple proportionnel ) qui est potentiellement en dessous de la vitesse max du robot. Si on augmente le rayon de r_enchaine pour aller plus vite, on va passer à la consigne suivante plus tôt et passer plus loin des cibles.  De plus, même si r_enchaine permet d'atteindre la vitesse max, le régulateur de vitesse tenterai d'aller à vitesse max même lors de virages serrés, ce qui n'est pas forcement une bonne chose ( si le robot glisse sur le côté pendant un virage, on se décale, mais les roues codeuses ne peuvent pas le capter !).
+
+Pour cela, une 2nd version de cet algorithme est en test. On défini 3 éléments: 
+  * Un cercle centré sur le robot de rayon r_vMax = VitesseMax/Kp_distance   permettant de générer une erreur de distance qui va entrainer une vitesse max en sortie de régulateur d'angle.
+  * Un cercle centré sur le robot de rayon r_next inférieur à r_vMax qui permet de décider de passer à la commande suivante si elle est enchainable.
+  * Un angle ang_enchaine qui permet de passer à la commande suivante si elle est enchainable tout en restant à vitesse max.
+
+L'algorithme fonctionne de la même manière que précédemment avec r_enchaine = r_vMax. La principale différence tient dans les conditions d'enchainement de la cible. On utilise la prochaine commande enchainable si une de ces condition est vérifié :
+  * Si la prochaine commande est dans le cercle de rayon r_vMax et que l'erreur de cap ( aka deltaTheta) est inférieur à ang_enchaine 
+  * Si la prochaine commande est dans le cercle de rayon r_next 
+
+Autrement dit, on enchaine la prochaine commande au loin si c'est presque tout droit, sinon on ralenti pour tourner. 
+
+>>> schéma <<  
