@@ -62,17 +62,21 @@ Notez bien que :
   * Envoyez une consigne de vitesse sur une durée assez longue pour être sur que vos réglages arrivent à tenir la vitesse (1500ms ~ 2000ms c'est bien)
   * Pour régler votre PI, vous pouvez d'abord régler Kp pour avoir un comportement grosse masse puis régler Ki pour minimiser le temps de réponse et l'erreur statique. Cette méthode entraine un Kp grand et un Ki faible. Mais des fois, un Ki grand et un Kp faible marche mieux, il faut tester !
 
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_vitesse_trop_faible.png)
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_vitesse_trop_fort.png)
 
 Une fois les 2 Pi réglés, on demande la même consigne de vitesse aux 2 PI pour voir comment ils se comportent. Si les 2 boucles d'asserv semblent se comporter de manière à peu prêt similaire ( temps de réponse à un échelon de vitesse + tenu de la consigne en régime stabilisé ) et que le robot avance vaguement droit, c'est pas mal !
 
- >> Screenshot d'exemple de commande en vitesse + resultat <<
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/consigne_vitesse_2roeus.png)
 
 
 # Réglage des régulateur de cap et de distance
 
 Les régulateurs en cap et distance sont de simples régulateurs proportionnels, ils sont donc facile à régler. Si le robot dérape au démarrage, ce n'est pas grave (le limiteur d'accélération règlera ça), mais il doit atteindre sa position sans oscillation. 
 
- >> screenshot avec commande en distance avec bon et mauvais réglage ( pas assez avec arret trop tôt + accoup et trop avec overshoot) <<
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_ok.png)
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_tropfaible.png)
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_trop_fort.png)
 
 
 # Réglage des limiteurs d'accélération
