@@ -57,7 +57,7 @@ Chaque roue est asservie en vitesse via des PI et peuvent être réglé à peut-
 >>>  Screenshot exemple commande + resultat <<<<
 
 Notez bien que : 
-  * l'accélération n'est pas limité, ce qui nous intéresse ici c'est si l'asserv va rapidement à la vitesse demandée et y reste sans osciller. 
+  * ~~l'accélération n'est pas limité, ce qui nous intéresse ici c'est si l'asserv va rapidement à la vitesse demandée et y reste sans osciller.~~
   * Testez que vos réglages fonctionnent pour toutes les vitesses possibles. Ie: a vitesse max, a 80%, a 50%, a 20% et aussi à une vitesse basse raisonnable.
   * Envoyez une consigne de vitesse sur une durée assez longue pour être sur que vos réglages arrivent à tenir la vitesse (1500ms ~ 2000ms c'est bien)
   * Pour régler votre PI, vous pouvez d'abord régler Kp pour avoir un comportement grosse masse puis régler Ki pour minimiser le temps de réponse et l'erreur statique. Cette méthode entraine un Kp grand et un Ki faible. Mais des fois, un Ki grand et un Kp faible marche mieux, il faut tester !
