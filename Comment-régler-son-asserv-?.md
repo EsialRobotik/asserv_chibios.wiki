@@ -54,7 +54,7 @@ Surtout, la valeur de  MAX_SPEED_MM_PER_SEC doit être une vitesse **atteignable
 
 Chaque roue est asservie en vitesse via des PI et peuvent être réglé à peut-prêt indépendamment. Pour cela, on utilise le clickodrome dans plotjuggler pour régler les coeffs PI, envoyer des consignes de vitesses et visualiser les résultats sur les courbes. 
 
->>>  Screenshot exemple commande + resultat <<<<
+![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/commande_roue_gauche.png)
 
 Notez bien que : 
   * ~~l'accélération n'est pas limité, ce qui nous intéresse ici c'est si l'asserv va rapidement à la vitesse demandée et y reste sans osciller.~~
