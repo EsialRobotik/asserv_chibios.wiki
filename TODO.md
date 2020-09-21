@@ -1,7 +1,8 @@
 # Prio
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
-* Mettre en conf la V2 des goto enchainé
-* Mettre les PI adaptatif dans une branche feature ( ou interface avec plusieurs classes possible plutôt...)
+* ~~Mettre en conf la V2 des goto enchainé~~
+* ~~Mettre les PI adaptatif dans une branche feature~~ ( ou interface avec plusieurs classes possible plutôt...)
+*  Renommer la classe slopeFilter + la spliter en 2 versions
 
 # Non prio
 * Inclure drivers slave I2C dans chibiOS : http://www.chibios.com/forum/viewtopic.php?t=3544
