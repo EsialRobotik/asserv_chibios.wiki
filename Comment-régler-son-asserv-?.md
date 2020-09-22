@@ -50,6 +50,13 @@ Il vous faut simplement spécifier :
 Par ailleurs, la valeur MAX_SPEED_MM_PER_SEC permet de donner la vitesse maximale atteignable pour votre robot. Cette vitesse s'applique pour les 2 régulateurs de vitesses, vous pouvez donc donner la vitesse max réelle de votre robot ( vous pouvez le déterminer en envoyant la commande de vitesse max aux 2 moteurs et regarder le résultat dans plotjuggler. Mais faites gaffes :) ).
 Surtout, la valeur de  MAX_SPEED_MM_PER_SEC doit être une vitesse **atteignable** ! 
 
+# Réglage grossier des limiteurs d'accélération
+
+Il y a une limite d'accélération appliqué à la sortie des régulateurs de cap et de distance, mais pour mettre au point le réglage des régulateur de vitesse, on essaye de se mettre dans un cas de figure vaguement réaliste, c'est à dire avec une consigne de vitesse limité en vitesse. Les consignes utilisés pour régler les régulateurs en vitesse réutilisent les 2 limiteurs d'accélération ( le limiteur d'accélération en distance pour la roue gauche, et le limiteur d'accélération en cap pour la roue droite).
+A cette étape, on se contente de mettre une limite d'accélération réaliste. Par exemple pour un robot dont la vitesse max est de 1m/s, une limite d'accélération de 0.66m/s^2 semble réaliste ( ie: 1.5s pour atteindre la Vmax ).
+Ne pas hésiter à l'étape suivante, au augmenter/diminuer cette limite !
+
+
 # Réglage des régulateurs en vitesses
 
 Chaque roue est asservie en vitesse via des PI et peuvent être réglé à peut-prêt indépendamment. Pour cela, on utilise le clickodrome dans plotjuggler pour régler les coeffs PI, envoyer des consignes de vitesses et visualiser les résultats sur les courbes. 
@@ -57,7 +64,6 @@ Chaque roue est asservie en vitesse via des PI et peuvent être réglé à peut-
 ![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/commande_roue_gauche.png)
 
 Notez bien que : 
-  * ~~l'accélération n'est pas limité, ce qui nous intéresse ici c'est si l'asserv va rapidement à la vitesse demandée et y reste sans osciller.~~
   * Testez que vos réglages fonctionnent pour toutes les vitesses possibles. Ie: a vitesse max, a 80%, a 50%, a 20% et aussi à une vitesse basse raisonnable.
   * Envoyez une consigne de vitesse sur une durée assez longue pour être sur que vos réglages arrivent à tenir la vitesse (1500ms ~ 2000ms c'est bien)
   * Pour régler votre PI, vous pouvez d'abord régler Kp pour avoir un comportement grosse masse puis régler Ki pour minimiser le temps de réponse et l'erreur statique. Cette méthode entraine un Kp grand et un Ki faible. Mais des fois, un Ki grand et un Kp faible marche mieux, il faut tester !
@@ -72,14 +78,14 @@ Une fois les 2 Pi réglés, on demande la même consigne de vitesse aux 2 PI pou
 
 # Réglage des régulateur de cap et de distance
 
-Les régulateurs en cap et distance sont de simples régulateurs proportionnels, ils sont donc facile à régler. Si le robot dérape au démarrage, ce n'est pas grave (le limiteur d'accélération règlera ça), mais il doit atteindre sa position sans oscillation. 
+Les régulateurs en cap et distance sont de simples régulateurs proportionnels, ils sont donc facile à régler. Si le robot dérape un peu au démarrage, ce n'est pas grave (le limiteur d'accélération règlera ça), mais il doit atteindre sa position sans oscillation. 
 
 ![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_ok.png)
 ![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_tropfaible.png)
 ![](https://github.com/EsialRobotik/asserv_nucleo/raw/master/misc/images_wiki/reglage_dist_trop_fort.png)
 
 
-# Réglage des limiteurs d'accélération
+# Réglage fin des limiteurs d'accélération
 
 Pour éviter de déraper on limite l'accélération à la sortie des 2 régulateurs (avant le mélange des consignes). La limite s'applique uniquement sur l'accélération, et pas sur la décélération! La décélération est géré directement par le régulateur proportionnel. 
 Il est important que les consignes de vitesses limités en accélération soient atteignables !
@@ -89,7 +95,7 @@ La limite d'accélération en sortie du régulateur de cap est simple et est exp
 
 
 La limite d'accélération en sortie du régulateur de distance est un poil plus complexe. On peut accélérer assez fort une fois le robot en mouvement, mais beaucoup moins quand il est à l'arrêt ou presque! Donc on va régler 3 valeurs : 
- * l'accélération minimale (acc_max) qui va être appliqué quand le robot est à l'arret
+ * l'accélération minimale (acc_max) qui va être appliqué quand le robot est à l'arrêt
  * l'accélération maximale (acc_min) qui va être appliqué quand le robot avancera assez vite
  * la vitesse (V_seuil) à partir de laquelle on considèrera que le robot avance assez vite pour appliquer l'accélération maximale.
 
