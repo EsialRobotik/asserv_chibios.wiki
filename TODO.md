@@ -1,5 +1,5 @@
 # Prio
-* Tester l'arret d'urgence + Tester version avec consigne vitesse nulle !
+* ~~Tester l'arret d'urgence + Tester version avec consigne vitesse nulle !~~
 * Inverser la logique de compil => compil par defaut = compil en version fonctionne pour la coupe
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Mettre en conf la V2 des goto enchainé~~
