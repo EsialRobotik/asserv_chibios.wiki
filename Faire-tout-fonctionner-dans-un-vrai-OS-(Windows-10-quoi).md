@@ -10,14 +10,13 @@ Vous allez donc installer les éléments suivants :
 * Toutes les dépendances des projets asserv_nucleo et PlotJuggler
 
 Il faut également lancer les commandes ci-dessous pour ajouter 2-3 trucs et modifier des permissions
-`sudo apt-get install gcc g++
-sudo apt-get -y install cmake
-sudo adduser $(whoami) dialout
-sudo chmod 666 /dev/ttyS3
-sudo chmod 666 /dev/ttyS4
-sudo apt-get install libtool
-sudo apt-get install libusb-1.0
-`
+`sudo apt-get install gcc g++`
+`sudo apt-get -y install cmake`
+`sudo adduser $(whoami) dialout`
+`sudo chmod 666 /dev/ttyS3`
+`sudo chmod 666 /dev/ttyS4`
+`sudo apt-get install libtool`
+`sudo apt-get install libusb-1.0`
 
 Et créer le fichier suivant
 
