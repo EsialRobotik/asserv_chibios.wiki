@@ -9,6 +9,7 @@
 * ~~Renommer la classe slopeFilter + la spliter en 2 versions~~
 
 # Non prio
+* Refactor le commandMananger -_-'
 * Inclure drivers slave I2C dans chibiOS : http://www.chibios.com/forum/viewtopic.php?t=3544
 * ~~Avoir un comptage en différentiel des ticks codeurs ( pour pouvoir avoir le compte total dans le shell )~~
 * ~~Ajouter le fichier geogebra dans la vue !!!!!!~~ 
