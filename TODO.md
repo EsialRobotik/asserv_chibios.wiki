@@ -1,5 +1,5 @@
 # Prio
-* Enlever le robot par defaut !!!! 
+* ~~Enlever le robot par defaut !!!! ~~
 * Tenter de faire des PD pour les régus de distance/cap ou rajouter un subset PI pour basses vitesses 
 * ~~Tester l'arret d'urgence + Tester version avec consigne vitesse nulle !~~
 * ~~Inverser la logique de compil => compil par defaut = compil en version fonctionne pour la coupe~~
