@@ -1,10 +1,12 @@
 # Prio
+* Enlever le robot par defaut !!!! 
+* Tenter de faire des PD pour les régus de distance/cap ou rajouter un subset PI pour basses vitesses 
 * ~~Tester l'arret d'urgence + Tester version avec consigne vitesse nulle !~~
 * ~~Inverser la logique de compil => compil par defaut = compil en version fonctionne pour la coupe~~
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Mettre en conf la V2 des goto enchainé~~
 * ~~Mettre les PI adaptatif dans une branche feature~~ ( ou interface avec plusieurs classes possible plutôt...)
-*  Renommer la classe slopeFilter + la spliter en 2 versions
+* ~~Renommer la classe slopeFilter + la spliter en 2 versions~~
 
 # Non prio
 * Inclure drivers slave I2C dans chibiOS : http://www.chibios.com/forum/viewtopic.php?t=3544
