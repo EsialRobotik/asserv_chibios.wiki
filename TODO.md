@@ -1,6 +1,8 @@
 # Prio
 * ~~Enlever le robot par defaut !!!!~~
 * Tenter de faire des PD pour les régus de distance/cap ou rajouter un subset PI pour basses vitesses 
+  * Les PD ne risquent pas de perturber les goto nostop ?
+  * Théoriquement les PI adaptatifs doivent être mieux ( toute consigne même basse vitesses est atteignable ), mais est-ce possible avec estimateur de vitesse actuel ?
 * ~~Tester l'arret d'urgence + Tester version avec consigne vitesse nulle !~~
 * ~~Inverser la logique de compil => compil par defaut = compil en version fonctionne pour la coupe~~
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
