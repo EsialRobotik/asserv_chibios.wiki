@@ -1,4 +1,5 @@
 # Prio
+* Dans le commandManager, fixer le TODO avec le bug 
 * ~~Command goto back + set X/Y/theta + command low Speed + Couper Regu angle ou distance~~
 * ~~Enlever le robot par defaut !!!!~~
 * Tenter de faire des PD pour les régus de distance/cap ou rajouter un subset PI pour basses vitesses 
