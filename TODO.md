@@ -1,4 +1,7 @@
 # Prio
+* Refactor le commandMananger  ( pour avoir plusieurs types de goto simple facilement )
+* Ajouter un goto nostop qui ralenti bcp mais ne s'arrète pas ( Vmax dépend de l'erreur d'angle ? )
+* Ajouter la compensation de la taille des codeuses avec la méthode auto pour la mesurer 
 * Dans le commandManager, fixer le TODO avec le bug 
 * ~~Command goto back + set X/Y/theta + command low Speed + Couper Regu angle ou distance~~
 * ~~Enlever le robot par defaut !!!!~~
@@ -15,7 +18,6 @@
 * ~~Renommer la classe slopeFilter + la spliter en 2 versions~~
 
 # Non prio
-* Refactor le commandMananger -_-'
 * Inclure drivers slave I2C dans chibiOS : http://www.chibios.com/forum/viewtopic.php?t=3544
 * ~~Avoir un comptage en différentiel des ticks codeurs ( pour pouvoir avoir le compte total dans le shell )~~
 * ~~Ajouter le fichier geogebra dans la vue !!!!!!~~ 
