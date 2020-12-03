@@ -16,7 +16,8 @@
 * ~~Inverser la logique de compil => compil par defaut = compil en version fonctionne pour la coupe~~
 * Faire une passage sur le nommage des variable ( avec les unités précisés)
 * ~~Mettre en conf la V2 des goto enchainé~~
-* ~~Mettre les PI adaptatif dans une branche feature~~ ( ou interface avec plusieurs classes possible plutôt...)
+* ~~Mettre les PI adaptatif dans une branche feature~~ 
+   * ~~ou interface avec plusieurs classes possible plutôt...~~
 * ~~Renommer la classe slopeFilter + la spliter en 2 versions~~
 
 # Non prio
