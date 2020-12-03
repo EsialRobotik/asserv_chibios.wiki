@@ -1,6 +1,8 @@
 # Prio
-* Refactor le commandMananger  ( pour avoir plusieurs types de goto simple facilement )
-* Ajouter un goto nostop qui ralenti bcp mais ne s'arrète pas ( Vmax dépend de l'erreur d'angle ? )
+* ~~Refactor le commandMananger  ( pour avoir plusieurs types de goto simple facilement )~~
+   * Très frais, mais semble ok !
+* ~~Ajouter un goto nostop qui ralenti bcp mais ne s'arrète pas ( Vmax dépend de l'erreur d'angle ? )~~
+   * Très frais, mais semble ok !
 * Ajouter la compensation de la taille des codeuses avec la méthode auto pour la mesurer ( voir https://cvra.ch/robot-software/howto/calibrate-odometry/ + https://github.com/VRAC-team/la-maxi-liste-ressources-eurobot/blob/master/odometrie/RCVA-Conseils_theoriques_pour_Eurobot.pdf )
 * Dans le commandManager, fixer le TODO avec le bug 
 * ~~Command goto back + set X/Y/theta + command low Speed + Couper Regu angle ou distance~~
@@ -35,10 +37,10 @@
   * Ce n'est pas possible de la même manière, voir réponse ici : https://os.mbed.com/questions/81309/How-to-use-file-systems-to-create-LocalF/
 * ~~Rajouter les consignes sauvagement supprimés dans le consignManager pour gerer, entre autre, l'arret d'urgence ^^'~~
   * Fait, mais à tester !
-* Intégrer le même protocole de communication utilisé précédemment entre la carte et la raspberry.
+* ~~Intégrer le même protocole de communication utilisé précédemment entre la carte et la raspberry.~~
 * Commenter .... 
 * ~~Faire des pages wiki pour expliquer la gestion de la consigne enchaîné, l'archi du contrôleur~~
   * Peut être faire des laïus sur les différentes configurations
 * ~~Voir si plusieurs set de coefficients seraient utiles en fonction de la vitesse demandé (ou actuelle?)~~
   * Done, mais il faudrait tester ...
-* Ajouter le réglage des pentes dans le control panel
+* ~~Ajouter le réglage des pentes dans le control panel~~
