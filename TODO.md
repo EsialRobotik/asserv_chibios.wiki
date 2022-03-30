@@ -3,8 +3,8 @@
    * Très frais, mais semble ok !
 * ~~Ajouter un goto nostop qui ralenti bcp mais ne s'arrète pas ( Vmax dépend de l'erreur d'angle ? )~~
    * Très frais, mais semble ok !
-* Ajouter la compensation de la taille des codeuses avec la méthode auto pour la mesurer ( voir https://cvra.ch/robot-software/howto/calibrate-odometry/ + https://github.com/VRAC-team/la-maxi-liste-ressources-eurobot/blob/master/odometrie/RCVA-Conseils_theoriques_pour_Eurobot.pdf )
-* Dans le commandManager, fixer le TODO avec le bug 
+* Ajouter la compensation de la taille des codeuses avec la méthode auto pour la mesurer ( voir https://cvra.ch/robot-software/howto/calibrate-odometry/ + https://github.com/VRAC-team/la-maxi-liste-ressources-eurobot/blob/master/odometrie/RCVA-Conseils_theoriques_pour_Eurobot.pdf ) => Pas concluant pour le moment !
+* ~~Dans le commandManager, fixer le TODO avec le bug~~
 * ~~Command goto back + set X/Y/theta + command low Speed + Couper Regu angle ou distance~~
 * ~~Enlever le robot par defaut !!!!~~
 * ~~Tenter de faire des PD pour les régus de distance/cap ou rajouter un subset PI pour basses vitesses~~
