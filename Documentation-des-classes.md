@@ -58,3 +58,30 @@ On comprends bien qu'on ne peut pas s'asservir sur ce genre de mesure... D'où l
 Si vous voulez aller plus vous pouvez lire ce thread : https://discourse.odriverobotics.com/t/rotor-encoder-pll-and-velocity/224
 
 Il faudra par contre régler la bande passante de cet estimateur, et pour cela je n'ai rien trouvé de très cadré. Je l'ai toujours réglé de manière empirique en utilisant plotjuggler pour superposer la courbes des ticks codeurs brute et l'estimation de la vitesse. Plus la bande passante est faible, plus la vitesse estimée sera lissée, mais plus elle aura du retard! A l'inverse plus la bande passante est grande, plus l'estimation de vitesse sera réactive, quitte à devenir instable ! 
+
+
+# CommandManager :
+Cette partie permet de gérer le déplacement du robot sur la table , elle prend en entrée des commandes de haut niveau de déplacement sur table et en sort des consignes en distance et angle. J'ai fais un découpage assez strict pour bien séparer les sujets et factoriser le code :
+
+## CommandList : 
+Une classe simple qui permet de gérer une liste de Commandes. L’implémentation ne nécessite pas de lock, ce qui est mieux pour notre cas d'utilisation temps réel.
+
+## CommandManager :
+Classe centrale qui permet d'ajouter de nouvelles commandes dans la liste, de mettre ou enlever un arrêt d'urgence, de remonter un statut pour le haut niveau et de lancer le calcul de nouvelles consignes pour le régulateur de distance et d'angle.
+
+## Les commandes :
+### StraitLine : 
+Comme son nom l'indique, cette commande permet d'avancer tout droit, en faisant varier la consigne du régulateur de distance uniquement
+### Turn : 
+Comme son nom l'indique, cette commande permet de tourner d'un angle spécifié, en faisant varier la consigne du régulateur d'angle uniquement
+### Goto : 
+Permet d'aller à une position en (x;y) sur la table. L'algorithme fonctionne en 4 étapes, 
+1. tant que le robot n'est pas suffisamment aligné vers le point cible, on donne uniquement des consignes d'angles.Par exemple, si on donne une cible derrière nous, cela évite de faire un grand arc de cercle non maîtrisé sur la table.
+2. Calculer en temps réel une consigne d'angle et de distance en fonction de notre position actuelle par rapport a la cible
+3. Une fois que le robot est en dessous d'une certaine distance, on ne calcule plus que des consignes d'angles. Sans cette étape, si on passe un mm à droite de la cible, le delta de distance sera de 1mm mais le delta d'angle sera de 90°, et donc le robot va se mettre à tourner autour de la cible.
+4. Une fois que la distance par rapport au point cible est en dessous d'un seuil, on se considère comme arrivé, et on peut donc passer à la commande suivante. 
+
+Il y a donc 3 paramètres à régler :
+* arrivalDistanceThreshold_mm : Distance en mm en dessous de laquelle, on considère qu'on est arrivée sur la cible, pour l'étape 4
+* gotoReturnThreshold_mm : Distance en mm à partir de laquelle, on ne calcul plus de consigne d’angle pour l'étape 3
+* gotoAngleThreshold_rad : Angle en radian au delà du quel, on ne génère pas de consigne de distance pour l'étape 1
