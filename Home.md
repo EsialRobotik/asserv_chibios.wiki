@@ -1,6 +1,7 @@
 Welcome to the asserv_nucleo wiki!
 * [Architecture](https://github.com/EsialRobotik/asserv_nucleo/wiki/Architecture)
 * [Plotjuggler ?](https://github.com/EsialRobotik/asserv_nucleo/wiki/Plotjuggler-%3F)
+* [Exemples-d'instanciation](https://github.com/EsialRobotik/asserv_nucleo/wiki/Exemples-d'instanciation)
 * [Documentation-des-classes](https://github.com/EsialRobotik/asserv_nucleo/wiki/Documentation-des-classes)
 * [Comment régler son asserv ?](https://github.com/EsialRobotik/asserv_nucleo/wiki/Comment-r%C3%A9gler-son-asserv-%3F)
 * [Compiler avec windows 10 (aka comment aller au devant des emmerdes)](https://github.com/EsialRobotik/asserv_nucleo/wiki/Faire-tout-fonctionner-dans-un-vrai-OS-(Windows-10-quoi))
