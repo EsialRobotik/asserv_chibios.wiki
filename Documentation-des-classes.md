@@ -41,3 +41,20 @@ Interface qui permet d'ajouter d'autres carte moteur...
 Carte de puissance (https://www.robot-electronics.co.uk/htm/md22tech.htm) qui date de temps imémoriaux (d'avant notre vénérable président, c'est dire !). Qui est grosse, pas pratique, ne peut pas fournir beaucoup de courant, mais à l'avantage d'être quasi idiot-proof :)
 ##Vnh5019: 
 Demandez à Cho de PM-Robotix 
+
+# Odometry:
+Estimation de la position en (x,y,thêta) du robot en partant du principe qu'entre 2 calcul, le robot a suivi une trajectoire en forme d'arc de cercle. ===> Lien vers une des docs sur le sujet
+
+
+# Regulator : 
+Régulateur proportionnel pur qui permet de réguler la distance ou l'angle. 
+
+# Pll :
+Estimateur de vitesse inspiré de celui codé dans l'Odrive. C'est un estimateur basé sur une boucle de régulation PI, j'avoue que c'est un peu magique mais ça a le bon goût de marcher :)
+Pourquoi utiliser un estimateur de vitesse? Augmenter la frequence d'asservissement a beaucoup d'avantages, mais lorsque la vitesse est faible, la vitesse minimale estimée devient grande. 
+
+Exemple, pour une frequence d'asserv de 500hz, soit Dt=0.002s, des roues de 3cm de rayon, soit un perimetre de 188.5 mm. Pour un encodeur de 4096ticks par tour, on a 0.04 mm/tick. Donc 1 tick mesuré sur une période d'asserv donne : (0.04*1)/0.002=20mm/sec et pour 2 : (0.04*2)/0.002=40mm/sec
+On comprends bien qu'on ne peut pas s'asservir sur ce genre de mesure... D'où l'estimateur, qui permet de lisser tout ça !
+Si vous voulez aller plus vous pouvez lire ce thread : https://discourse.odriverobotics.com/t/rotor-encoder-pll-and-velocity/224
+
+Il faudra par contre régler la bande passante de cet estimateur, et pour cela je n'ai rien trouvé de très cadré. Je l'ai toujours réglé de manière empirique en utilisant plotjuggler pour superposer la courbes des ticks codeurs brute et l'estimation de la vitesse. Plus la bande passante est faible, plus la vitesse estimée sera lissée, mais plus elle aura du retard! A l'inverse plus la bande passante est grande, plus l'estimation de vitesse sera réactive, quitte à devenir instable ! 
