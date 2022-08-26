@@ -1,4 +1,15 @@
-Welcome to the asserv_nucleo wiki!
+# Présentation
+
+Tout d'abord, il peut-être utile de lire la documentation de PM robotique sur le sujet <<<.
+
+Puis regarder l'[Architecture](https://github.com/EsialRobotik/asserv_nucleo/wiki/Architecture) du système et les [Exemples-d'instanciation](https://github.com/EsialRobotik/asserv_nucleo/wiki/Exemples-d'instanciation).
+
+Pour aller plus loin, la [Documentation-des-classes](https://github.com/EsialRobotik/asserv_nucleo/wiki/Documentation-des-classes) devrait vous aider et enfin la documentation sur le [reglage](https://github.com/EsialRobotik/asserv_nucleo/wiki/Comment-r%C3%A9gler-son-asserv-%3F) sera utile :)
+
+
+
+
+Index: 
 * [Architecture](https://github.com/EsialRobotik/asserv_nucleo/wiki/Architecture)
 * [Plotjuggler ?](https://github.com/EsialRobotik/asserv_nucleo/wiki/Plotjuggler-%3F)
 * [Exemples-d'instanciation](https://github.com/EsialRobotik/asserv_nucleo/wiki/Exemples-d'instanciation)
