@@ -85,3 +85,8 @@ Il y a donc 3 paramètres à régler :
 * arrivalDistanceThreshold_mm : Distance en mm en dessous de laquelle, on considère qu'on est arrivée sur la cible, pour l'étape 4
 * gotoReturnThreshold_mm : Distance en mm à partir de laquelle, on ne calcul plus de consigne d’angle pour l'étape 3
 * gotoAngleThreshold_rad : Angle en radian au delà du quel, on ne génère pas de consigne de distance pour l'étape 1
+
+### GotoAngle : 
+Permet de faire face à un point en (x;y) sur la table. Il n'y a qu'un seul paramètre à régler, m_arrivalAngleThreshold_rad, angle en radian en deçà du quel, on considère le but atteint.
+### GotoNoStop : 
+Cette commande offre le même service qu'un Goto, mais tente de ne pas s’arrêter sur le point mais de passer proche en ralentissant si le point suivant est enchainable. Cette commande reste un peu du bricolage, et n'est pas facile à appréhender ni régler. 
