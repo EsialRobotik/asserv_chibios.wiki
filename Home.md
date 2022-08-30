@@ -1,6 +1,8 @@
 # Présentation
 
-Tout d'abord, il peut-être utile de lire la documentation de PM robotique sur le sujet <<<.
+Tout d'abord, il peut-être utile de lire les documentations de PM robotix sur le sujet:
+* [asservissement et pilotage de robot autonome](https://www.pm-robotix.eu/2022/02/02/asservissement-et-pilotage-de-robot-autonome/)
+* [comment améliorer vos PID](https://www.pm-robotix.eu/2022/01/19/ameliorer-vos-regulateurs-pid/)
 
 Puis regarder l'[Architecture](https://github.com/EsialRobotik/asserv_nucleo/wiki/Architecture) du système et les [Exemples-d'instanciation](https://github.com/EsialRobotik/asserv_nucleo/wiki/Exemples-d'instanciation).
 
