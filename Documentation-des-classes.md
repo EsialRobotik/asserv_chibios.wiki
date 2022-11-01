@@ -39,7 +39,7 @@ Cette classe est un enfant de SpeedController, ce qui permet de la substituer et
 Interface qui permet d'ajouter d'autres carte moteur...
 ## MD22 :
 Carte de puissance (https://www.robot-electronics.co.uk/htm/md22tech.htm) qui date de temps imémoriaux (d'avant notre vénérable président, c'est dire !). Qui est grosse, pas pratique, ne peut pas fournir beaucoup de courant, mais à l'avantage d'être quasi idiot-proof :)
-##Vnh5019: 
+## Vnh5019: 
 Demandez à Cho de PM-Robotix 
 
 # Odometry:
